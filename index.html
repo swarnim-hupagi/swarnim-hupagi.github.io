@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Swarnim</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f8;--ink:#1b1f3b;--muted:#566083;--line:#cfd6ea;--accent:#3d5afe;--onaccent:#fff;--panel:#e0e5f4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12142a;--ink:#eceffc;--muted:#a3abd0;--line:#2c3157;--accent:#8fa0ff;--onaccent:#12142a;--panel:#1b1f3d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12142a;--ink:#eceffc;--muted:#a3abd0;--line:#2c3157;--accent:#8fa0ff;--onaccent:#12142a;--panel:#1b1f3d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.55;
+background:radial-gradient(520px circle at var(--mx,70%) var(--my,10%),color-mix(in srgb,var(--accent) 22%,transparent),transparent 70%) var(--bg);background-attachment:fixed}
+main{max-width:50rem;margin:0 auto;padding:10vh 1.5rem 4rem}
+h1{font-size:clamp(3.4rem,17vw,9rem);line-height:.95;letter-spacing:-.04em;margin:0 0 1rem;font-weight:800;display:flex;flex-wrap:wrap;cursor:default;touch-action:pan-y}
+h1 span{display:inline-block;font-variation-settings:"wght" 800;animation:rise .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*70ms)}
+@keyframes rise{from{opacity:0;transform:translateY(60%) rotate(6deg)}to{opacity:1;transform:none}}
+.lead{font-size:clamp(1.3rem,4vw,1.8rem);margin:0 0 4rem;color:var(--muted);min-height:2.4em}
+.lead b{color:var(--ink);font-weight:700;display:inline-block;transition:opacity .35s,transform .35s}
+.lead b.out{opacity:0;transform:translateY(.3em)}
+h2{font-size:1rem;font-weight:700;margin:0 0 .75rem;color:var(--muted)}
+section{margin-bottom:3.5rem}
+.edu{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid var(--line)}
+.edu li{position:relative;padding:.4rem 0 1.4rem}
+.edu li::before{content:"";position:absolute;left:calc(-1.4rem - 7px);top:.85rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.edu li:last-child{padding-bottom:.4rem}
+.edu li:last-child::before{background:var(--accent)}
+.edu strong{display:block;font-size:1.35rem;line-height:1.2}
+.edu span{color:var(--muted)}
+.facts{display:flex;gap:.6rem;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.facts li{padding:.45rem 1rem;border-radius:99px;background:var(--panel);font-weight:700}
+.links{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.links a,.links .row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem .6rem;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:clamp(1.4rem,5vw,2.1rem);font-weight:700;letter-spacing:-.02em;transition:background .2s,color .2s,padding .2s}
+.links small{font-size:.85rem;font-weight:400;letter-spacing:0;color:inherit;opacity:.75;text-align:right;overflow-wrap:anywhere}
+.links a:hover,.links a:focus-visible{background:var(--accent);color:var(--onaccent);padding-left:1.2rem}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.row button{font:inherit;font-size:.85rem;font-weight:400;letter-spacing:0;padding:.2rem .8rem;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;cursor:pointer}
+.row span{display:flex;align-items:baseline;gap:.8rem}
+#theme{position:fixed;top:calc(env(safe-area-inset-top,0px) + .8rem);right:.8rem;width:2.5rem;height:2.5rem;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:1.1rem;cursor:pointer}
+footer{color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){h1 span{animation:none}.lead b{transition:none}}
+</style>
+</head>
+<body>
+<button id="theme" type="button" aria-label="Switch light and dark mode">◐</button>
+<main>
+<h1 id="name" aria-label="Swarnim"></h1>
+<p class="lead">I’m <b id="word">a student</b><br>at Zenith School of AI.</p>
+
+<section>
+<h2>At a glance</h2>
+<ul class="facts"><li>Swarnim</li><li>19 years old</li><li>Student</li></ul>
+</section>
+
+<section>
+<h2>Education</h2>
+<ol class="edu">
+<li><strong>Shri Ram Global School</strong><span>School</span></li>
+<li><strong>Zenith School of AI</strong><span>College</span></li>
+</ol>
+</section>
+
+<section>
+<h2>Find me</h2>
+<ul class="links">
+<li><a href="https://github.com/swarnim-hupagi">GitHub<small>swarnim-hupagi</small></a></li>
+<li><a href="https://www.linkedin.com/in/swarnim-maindola-09b35b436/">LinkedIn<small>Swarnim Maindola</small></a></li>
+<li><a href="https://www.instagram.com/swarnim_2508/">Instagram<small>@swarnim_2508</small></a></li>
+<li><div class="row">Discord<span><small>hupagi</small><button id="cp" type="button">Copy</button></span></div></li>
+</ul>
+</section>
+
+<footer>Made with Claude.</footer>
+</main>
+<script>
+(function(){
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var h=document.getElementById('name'),letters=[];
+'Swarnim'.split('').forEach(function(c,i){var s=document.createElement('span');s.textContent=c;s.style.setProperty('--i',i);s.setAttribute('aria-hidden','true');h.appendChild(s);letters.push(s)});
+var px=null,py=null,last=0;
+function move(e){px=e.clientX;py=e.clientY;last=performance.now();document.body.style.setProperty('--mx',px+'px');document.body.style.setProperty('--my',py+'px')}
+window.addEventListener('pointermove',move);
+window.addEventListener('pointerdown',move);
+function frame(t){
+letters.forEach(function(s,i){
+var w=500+300*Math.sin(t/700-i*.7);
+if(px!==null&&t-last<2500){
+var r=s.getBoundingClientRect(),d=Math.hypot(px-(r.left+r.width/2),py-(r.top+r.height/2));
+w=200+600*Math.max(0,1-d/260);
+}
+s.style.fontVariationSettings='"wght" '+Math.round(w);
+});
+requestAnimationFrame(frame);
+}
+if(!reduce)setTimeout(function(){requestAnimationFrame(frame)},900);
+var words=['a student','19 years old','learning AI'],k=0,el=document.getElementById('word');
+if(!reduce)setInterval(function(){el.classList.add('out');setTimeout(function(){k=(k+1)%words.length;el.textContent=words[k];el.classList.remove('out')},350)},2600);
+document.getElementById('cp').addEventListener('click',function(){
+var b=this;
+try{navigator.clipboard.writeText('hupagi').then(function(){b.textContent='Copied'}).catch(function(){b.textContent='Select and copy'})}catch(e){b.textContent='Select and copy'}
+setTimeout(function(){b.textContent='Copy'},1800);
+});
+document.getElementById('theme').addEventListener('click',function(){
+var r=document.documentElement,dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+r.setAttribute('data-theme',dark?'light':'dark');
+});
+})();
+</script>
+</body>
+</html>
