@@ -1,0 +1,10 @@
+﻿[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.swarnimhupagi.gotcha",
+      "sha256_cert_fingerprints": ["EB:C7:DC:A9:03:2E:DC:A2:94:64:ED:F9:F3:72:AC:11:EA:2C:ED:11:0E:E4:BA:C0:03:87:9D:93:EC:D0:AD:15"]
+    }
+  }
+]
